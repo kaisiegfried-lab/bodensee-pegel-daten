@@ -1,5 +1,7 @@
 # bodensee-pegel-daten
 
+[![On GitHub's Eye View](https://img.shields.io/badge/on-GitHub's_Eye_View-39d0ff)](https://johnnythetank.github.io/githubs-eye-view/#layers=lake-constance-level)
+
 Messwerte des Bodensee-Pegels **Konstanz** für [bodensee-pegel.de](https://bodensee-pegel.de),
 stündlich automatisch aktualisiert.
 
