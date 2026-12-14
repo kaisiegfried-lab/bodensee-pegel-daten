@@ -5058,6 +5058,22 @@
     {
       "timestamp": "2026-12-14T04:45:00Z",
       "value_cm": 283
+    },
+    {
+      "timestamp": "2026-12-14T05:00:00Z",
+      "value_cm": 283
+    },
+    {
+      "timestamp": "2026-12-14T05:15:00Z",
+      "value_cm": 283
+    },
+    {
+      "timestamp": "2026-12-14T05:30:00Z",
+      "value_cm": 283
+    },
+    {
+      "timestamp": "2026-12-14T05:45:00Z",
+      "value_cm": 283
     }
   ]
 }
