@@ -5966,6 +5966,22 @@
     {
       "timestamp": "2026-12-16T13:45:00Z",
       "value_cm": 283
+    },
+    {
+      "timestamp": "2026-12-16T14:00:00Z",
+      "value_cm": 283
+    },
+    {
+      "timestamp": "2026-12-16T14:15:00Z",
+      "value_cm": 282
+    },
+    {
+      "timestamp": "2026-12-16T14:30:00Z",
+      "value_cm": 283
+    },
+    {
+      "timestamp": "2026-12-16T14:45:00Z",
+      "value_cm": 282
     }
   ]
 }
