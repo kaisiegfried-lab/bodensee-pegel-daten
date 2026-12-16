@@ -5882,6 +5882,26 @@
     {
       "timestamp": "2026-12-16T08:30:00Z",
       "value_cm": 282
+    },
+    {
+      "timestamp": "2026-12-16T08:45:00Z",
+      "value_cm": 283
+    },
+    {
+      "timestamp": "2026-12-16T09:00:00Z",
+      "value_cm": 283
+    },
+    {
+      "timestamp": "2026-12-16T09:15:00Z",
+      "value_cm": 283
+    },
+    {
+      "timestamp": "2026-12-16T09:30:00Z",
+      "value_cm": 282
+    },
+    {
+      "timestamp": "2026-12-16T09:45:00Z",
+      "value_cm": 283
     }
   ]
 }
