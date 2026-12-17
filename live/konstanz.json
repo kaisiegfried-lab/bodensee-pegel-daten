@@ -4,12 +4,8 @@
   "value_m_nhn": 394.71,
   "timestamp": "2026-12-17T16:45:00Z",
   "trend_6h_cm": 0,
-  "trend_24h_cm": 0,
+  "trend_24h_cm": -1,
   "series_24h": [
-    {
-      "timestamp": "2026-12-16T17:00:00Z",
-      "value_cm": 282
-    },
     {
       "timestamp": "2026-12-16T17:15:00Z",
       "value_cm": 283
@@ -391,6 +387,6 @@
       "value_cm": 282
     }
   ],
-  "fetched_at": "2026-12-17T16:51:32.320Z",
+  "fetched_at": "2026-12-17T17:03:25.519Z",
   "source": "PEGELONLINE (WSV), ungeprüfte Rohdaten, DL-DE-Zero 2.0"
 }
