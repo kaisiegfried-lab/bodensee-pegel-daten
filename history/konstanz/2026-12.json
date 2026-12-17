@@ -6270,6 +6270,22 @@
     {
       "timestamp": "2026-12-17T08:45:00Z",
       "value_cm": 283
+    },
+    {
+      "timestamp": "2026-12-17T09:00:00Z",
+      "value_cm": 282
+    },
+    {
+      "timestamp": "2026-12-17T09:15:00Z",
+      "value_cm": 282
+    },
+    {
+      "timestamp": "2026-12-17T09:30:00Z",
+      "value_cm": 282
+    },
+    {
+      "timestamp": "2026-12-17T09:45:00Z",
+      "value_cm": 283
     }
   ]
 }
