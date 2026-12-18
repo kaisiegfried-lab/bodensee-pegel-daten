@@ -7,10 +7,6 @@
   "trend_24h_cm": 0,
   "series_24h": [
     {
-      "timestamp": "2026-12-17T01:00:00Z",
-      "value_cm": 282
-    },
-    {
       "timestamp": "2026-12-17T01:15:00Z",
       "value_cm": 282
     },
@@ -391,6 +387,6 @@
       "value_cm": 282
     }
   ],
-  "fetched_at": "2026-12-18T00:56:32.336Z",
+  "fetched_at": "2026-12-18T01:03:23.453Z",
   "source": "PEGELONLINE (WSV), ungeprüfte Rohdaten, DL-DE-Zero 2.0"
 }
