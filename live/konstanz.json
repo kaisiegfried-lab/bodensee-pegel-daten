@@ -2,42 +2,10 @@
   "station": "Konstanz",
   "value_cm": 281,
   "value_m_nhn": 394.7,
-  "timestamp": "2026-12-18T19:00:00Z",
+  "timestamp": "2026-12-18T20:45:00Z",
   "trend_6h_cm": 0,
   "trend_24h_cm": -1,
   "series_24h": [
-    {
-      "timestamp": "2026-12-17T19:15:00Z",
-      "value_cm": 282
-    },
-    {
-      "timestamp": "2026-12-17T19:30:00Z",
-      "value_cm": 282
-    },
-    {
-      "timestamp": "2026-12-17T19:45:00Z",
-      "value_cm": 282
-    },
-    {
-      "timestamp": "2026-12-17T20:00:00Z",
-      "value_cm": 282
-    },
-    {
-      "timestamp": "2026-12-17T20:15:00Z",
-      "value_cm": 282
-    },
-    {
-      "timestamp": "2026-12-17T20:30:00Z",
-      "value_cm": 282
-    },
-    {
-      "timestamp": "2026-12-17T20:45:00Z",
-      "value_cm": 282
-    },
-    {
-      "timestamp": "2026-12-17T21:00:00Z",
-      "value_cm": 282
-    },
     {
       "timestamp": "2026-12-17T21:15:00Z",
       "value_cm": 282
@@ -389,8 +357,36 @@
     {
       "timestamp": "2026-12-18T19:00:00Z",
       "value_cm": 281
+    },
+    {
+      "timestamp": "2026-12-18T19:15:00Z",
+      "value_cm": 281
+    },
+    {
+      "timestamp": "2026-12-18T19:30:00Z",
+      "value_cm": 281
+    },
+    {
+      "timestamp": "2026-12-18T19:45:00Z",
+      "value_cm": 281
+    },
+    {
+      "timestamp": "2026-12-18T20:00:00Z",
+      "value_cm": 281
+    },
+    {
+      "timestamp": "2026-12-18T20:15:00Z",
+      "value_cm": 281
+    },
+    {
+      "timestamp": "2026-12-18T20:30:00Z",
+      "value_cm": 281
+    },
+    {
+      "timestamp": "2026-12-18T20:45:00Z",
+      "value_cm": 281
     }
   ],
-  "fetched_at": "2026-12-18T19:12:32.619Z",
+  "fetched_at": "2026-12-18T21:03:27.372Z",
   "source": "PEGELONLINE (WSV), ungeprüfte Rohdaten, DL-DE-Zero 2.0"
 }
