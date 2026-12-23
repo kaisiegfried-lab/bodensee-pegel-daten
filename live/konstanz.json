@@ -7,22 +7,6 @@
   "trend_24h_cm": null,
   "series_24h": [
     {
-      "timestamp": "2026-12-22T08:15:00Z",
-      "value_cm": 277
-    },
-    {
-      "timestamp": "2026-12-22T08:30:00Z",
-      "value_cm": 277
-    },
-    {
-      "timestamp": "2026-12-22T08:45:00Z",
-      "value_cm": 278
-    },
-    {
-      "timestamp": "2026-12-22T09:00:00Z",
-      "value_cm": 277
-    },
-    {
       "timestamp": "2026-12-22T09:15:00Z",
       "value_cm": 277
     },
@@ -379,6 +363,6 @@
       "value_cm": 276
     }
   ],
-  "fetched_at": "2026-12-23T08:03:28.003Z",
+  "fetched_at": "2026-12-23T09:03:29.101Z",
   "source": "PEGELONLINE (WSV), ungeprüfte Rohdaten, DL-DE-Zero 2.0"
 }
