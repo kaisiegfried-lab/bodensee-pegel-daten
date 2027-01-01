@@ -2,8 +2,8 @@
   "station": "Konstanz",
   "value_cm": 276,
   "value_m_nhn": 394.65,
-  "timestamp": "2027-01-01T02:45:00Z",
-  "trend_6h_cm": 0,
+  "timestamp": "2027-01-01T03:00:00Z",
+  "trend_6h_cm": -1,
   "trend_24h_cm": 0,
   "series_24h": [
     {
@@ -385,8 +385,12 @@
     {
       "timestamp": "2027-01-01T02:45:00Z",
       "value_cm": 276
+    },
+    {
+      "timestamp": "2027-01-01T03:00:00Z",
+      "value_cm": 276
     }
   ],
-  "fetched_at": "2027-01-01T03:03:40.018Z",
+  "fetched_at": "2027-01-01T03:06:05.525Z",
   "source": "PEGELONLINE (WSV), ungeprüfte Rohdaten, DL-DE-Zero 2.0"
 }
