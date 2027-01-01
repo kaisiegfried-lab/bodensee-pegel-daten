@@ -178,6 +178,18 @@
     {
       "timestamp": "2027-01-01T10:45:00Z",
       "value_cm": 277
+    },
+    {
+      "timestamp": "2027-01-01T11:00:00Z",
+      "value_cm": 276
+    },
+    {
+      "timestamp": "2027-01-01T11:15:00Z",
+      "value_cm": 276
+    },
+    {
+      "timestamp": "2027-01-01T11:30:00Z",
+      "value_cm": 276
     }
   ]
 }
