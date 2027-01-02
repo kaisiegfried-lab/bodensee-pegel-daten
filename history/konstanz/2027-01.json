@@ -434,6 +434,22 @@
     {
       "timestamp": "2027-01-02T02:45:00Z",
       "value_cm": 274
+    },
+    {
+      "timestamp": "2027-01-02T03:00:00Z",
+      "value_cm": 275
+    },
+    {
+      "timestamp": "2027-01-02T03:15:00Z",
+      "value_cm": 276
+    },
+    {
+      "timestamp": "2027-01-02T03:30:00Z",
+      "value_cm": 275
+    },
+    {
+      "timestamp": "2027-01-02T03:45:00Z",
+      "value_cm": 275
     }
   ]
 }
